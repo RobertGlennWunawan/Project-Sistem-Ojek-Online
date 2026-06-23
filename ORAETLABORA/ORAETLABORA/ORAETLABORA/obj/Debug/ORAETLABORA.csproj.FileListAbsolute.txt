@@ -1,0 +1,85 @@
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.csproj.AssemblyReference.cache
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.csproj.SuggestedBindingRedirects.cache
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormFoto.resources
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormHistory.resources
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormLogin.resources
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormLokasiDriver.resources
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormPemesananDriver.resources
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormPemesananUser.resources
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormProfil.resources
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormSignUp.resources
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormTambahAdmin.resources
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormTopUp.resources
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormUtama.resources
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormVerifikasi.resources
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.Properties.Resources.resources
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.csproj.GenerateResource.cache
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.csproj.CoreCompileInputs.cache
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA\bin\Debug\ORAETLABORA.exe.config
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA\bin\Debug\ORAETLABORA.exe
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA\bin\Debug\ORAETLABORA.pdb
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA\bin\Debug\MySql.Data.dll
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA\bin\Debug\ORAETLABORA_LIB.dll
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA\bin\Debug\ORAETLABORA_LIB.pdb
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.csproj.CopyComplete
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.exe
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.pdb
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.csproj.AssemblyReference.cache
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.exe.config
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.exe
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.pdb
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA\bin\Debug\ORAETLABORA.exe.config
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA\bin\Debug\ORAETLABORA.exe
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA\bin\Debug\ORAETLABORA.pdb
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA\bin\Debug\ORAETLABORA_LIB.dll
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA\bin\Debug\ORAETLABORA_LIB.pdb
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormHistory.resources
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormLogin.resources
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormLokasiDriver.resources
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormPemesananDriver.resources
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormPemesananUser.resources
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormSignUp.resources
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormTambahAdmin.resources
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormTopUp.resources
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormUtama.resources
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormVerifikasi.resources
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.Properties.Resources.resources
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.csproj.GenerateResource.cache
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.csproj.CoreCompileInputs.cache
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.csproj.CopyComplete
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormProfil.resources
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA\bin\Debug\ORAETLABORA.exe.config
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA\bin\Debug\ORAETLABORA.exe
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA\bin\Debug\ORAETLABORA.pdb
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA\bin\Debug\ORAETLABORA_LIB.dll
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA\bin\Debug\ORAETLABORA_LIB.pdb
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.csproj.AssemblyReference.cache
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormHistory.resources
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormLogin.resources
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormLokasiDriver.resources
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormPemesananDriver.resources
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormPemesananUser.resources
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormProfil.resources
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormSignUp.resources
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormTambahAdmin.resources
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormTopUp.resources
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormUtama.resources
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.FormVerifikasi.resources
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.Properties.Resources.resources
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.csproj.GenerateResource.cache
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.csproj.CoreCompileInputs.cache
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.csproj.CopyComplete
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.exe
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA\obj\Debug\ORAETLABORA.pdb

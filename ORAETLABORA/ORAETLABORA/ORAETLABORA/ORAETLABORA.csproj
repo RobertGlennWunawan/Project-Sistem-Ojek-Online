@@ -1,0 +1,244 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{8D2CCE11-F2D6-4108-8A9D-F991F31596B6}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>ORAETLABORA</RootNamespace>
+    <AssemblyName>ORAETLABORA</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="MySql.Data">
+      <HintPath>..\..\MySql.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.6.1.2\lib\net462\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.4.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.6.3\lib\net462\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="db.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>db.settings</DependentUpon>
+    </Compile>
+    <Compile Include="FormFoto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormFoto.Designer.cs">
+      <DependentUpon>FormFoto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormHistory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormHistory.Designer.cs">
+      <DependentUpon>FormHistory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormLogin.Designer.cs">
+      <DependentUpon>FormLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormLokasiDriver.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormLokasiDriver.Designer.cs">
+      <DependentUpon>FormLokasiDriver.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormPemesananDriver.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormPemesananDriver.Designer.cs">
+      <DependentUpon>FormPemesananDriver.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormPemesananUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormPemesananUser.Designer.cs">
+      <DependentUpon>FormPemesananUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormProfil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormProfil.Designer.cs">
+      <DependentUpon>FormProfil.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormSignUp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormSignUp.Designer.cs">
+      <DependentUpon>FormSignUp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormTambahAdmin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormTambahAdmin.Designer.cs">
+      <DependentUpon>FormTambahAdmin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormTopUp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormTopUp.Designer.cs">
+      <DependentUpon>FormTopUp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormUtama.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormUtama.Designer.cs">
+      <DependentUpon>FormUtama.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormVerifikasi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormVerifikasi.Designer.cs">
+      <DependentUpon>FormVerifikasi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="FormHistory.resx">
+      <DependentUpon>FormHistory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormLogin.resx">
+      <DependentUpon>FormLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormLokasiDriver.resx">
+      <DependentUpon>FormLokasiDriver.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormPemesananDriver.resx">
+      <DependentUpon>FormPemesananDriver.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormPemesananUser.resx">
+      <DependentUpon>FormPemesananUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProfil.resx">
+      <DependentUpon>FormProfil.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormSignUp.resx">
+      <DependentUpon>FormSignUp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormTambahAdmin.resx">
+      <DependentUpon>FormTambahAdmin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormTopUp.resx">
+      <DependentUpon>FormTopUp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormUtama.resx">
+      <DependentUpon>FormUtama.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormVerifikasi.resx">
+      <DependentUpon>FormVerifikasi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="db.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>db.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Resources\athlete - Copy %282%29.png" />
+    <Content Include="Resources\athlete - Copy.png" />
+    <Content Include="Resources\athlete.png" />
+    <Content Include="Resources\athlete1 - Copy %282%29.png" />
+    <Content Include="Resources\athlete1 - Copy.png" />
+    <Content Include="Resources\athlete1.png" />
+    <None Include="Resources\athlete2.png" />
+    <Content Include="Resources\author - Copy %282%29.png" />
+    <Content Include="Resources\author - Copy.png" />
+    <Content Include="Resources\author.png" />
+    <Content Include="Resources\author1 - Copy %282%29.png" />
+    <Content Include="Resources\author1 - Copy.png" />
+    <Content Include="Resources\author1.png" />
+    <Content Include="Resources\Desain tanpa judul %281%29 - Copy %282%29.png" />
+    <Content Include="Resources\Desain tanpa judul %281%29 - Copy.png" />
+    <Content Include="Resources\Desain tanpa judul %281%29.png" />
+    <Content Include="Resources\GOMOTOBG - Copy %282%29.png" />
+    <Content Include="Resources\GOMOTOBG - Copy.png" />
+    <Content Include="Resources\GOMOTOBG.png" />
+    <Content Include="Resources\man %281%29 - Copy %282%29.png" />
+    <Content Include="Resources\man %281%29 - Copy.png" />
+    <Content Include="Resources\man %281%29.png" />
+    <Content Include="Resources\man %281%291 - Copy.png" />
+    <Content Include="Resources\man %281%291.png" />
+    <Content Include="Resources\man - Copy.png" />
+    <Content Include="Resources\man.png" />
+    <Content Include="Resources\man1 - Copy.png" />
+    <Content Include="Resources\man1.png" />
+    <Content Include="Resources\profile - Copy.png" />
+    <Content Include="Resources\profile.png" />
+    <Content Include="Resources\profile1.png" />
+    <Content Include="Resources\Screenshot 2023-10-26 190051.png" />
+    <Content Include="Resources\White Free Delivery Promo Instagram Post %281%29.png" />
+    <Content Include="Resources\winner.png" />
+    <Content Include="Resources\winner1.png" />
+    <Content Include="Resources\woman.png" />
+    <Content Include="Resources\woman1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ORAETLABORA_LIB\ORAETLABORA_LIB.csproj">
+      <Project>{7fabfa2d-6c95-41df-b6de-2766a78f6a47}</Project>
+      <Name>ORAETLABORA_LIB</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,33 @@
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA_LIB\obj\Debug\ORAETLABORA_LIB.csproj.AssemblyReference.cache
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA_LIB\obj\Debug\ORAETLABORA_LIB.csproj.CoreCompileInputs.cache
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA_LIB\bin\Debug\ORAETLABORA_LIB.dll
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA_LIB\bin\Debug\ORAETLABORA_LIB.pdb
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA_LIB\bin\Debug\MySql.Data.dll
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA_LIB\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA_LIB\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA_LIB\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA_LIB\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA_LIB\obj\Debug\ORAETLABORA_LIB.csproj.CopyComplete
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA_LIB\obj\Debug\ORAETLABORA_LIB.dll
+C:\Users\daffa dzaky\Downloads\ORAETLABORA\ORAETLABORA_LIB\obj\Debug\ORAETLABORA_LIB.pdb
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA_LIB\bin\Debug\ORAETLABORA_LIB.dll
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA_LIB\bin\Debug\ORAETLABORA_LIB.pdb
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA_LIB\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA_LIB\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA_LIB\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA_LIB\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA_LIB\obj\Debug\ORAETLABORA_LIB.csproj.CoreCompileInputs.cache
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA_LIB\obj\Debug\ORAETLABORA_LIB.csproj.CopyComplete
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA_LIB\obj\Debug\ORAETLABORA_LIB.dll
+D:\Download\ORAETLABORA\ORAETLABORA\ORAETLABORA_LIB\obj\Debug\ORAETLABORA_LIB.pdb
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA_LIB\bin\Debug\ORAETLABORA_LIB.dll
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA_LIB\bin\Debug\ORAETLABORA_LIB.pdb
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA_LIB\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA_LIB\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA_LIB\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA_LIB\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA_LIB\obj\Debug\ORAETLABORA_LIB.csproj.AssemblyReference.cache
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA_LIB\obj\Debug\ORAETLABORA_LIB.csproj.CoreCompileInputs.cache
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA_LIB\obj\Debug\ORAETLABORA_LIB.csproj.CopyComplete
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA_LIB\obj\Debug\ORAETLABORA_LIB.dll
+C:\Users\GLENN\Downloads\ORAETLABORA (2)\ORAETLABORA\ORAETLABORA\ORAETLABORA_LIB\obj\Debug\ORAETLABORA_LIB.pdb
